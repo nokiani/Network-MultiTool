@@ -1,4 +1,4 @@
-FROM alpine:3.23.5
+FROM alpine:3.25.1
 
 LABEL org.opencontainers.image.authors="Alexey Zolotarev, Kamran Azeem & Henrik Høegh (alexey.zolotareff@gmail.com, kamranazeem@gmail.com, henrikrhoegh@gmail.com)"
 LABEL org.opencontainers.image.description="Network multitool with various debugging utilities"
